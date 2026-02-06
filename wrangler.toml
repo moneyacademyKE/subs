@@ -1,0 +1,13 @@
+name = "subs"
+main = "./src/worker.tsx"
+compatibility_date = "2025-02-01"
+
+compatibility_flags = [ "nodejs_compat" ]
+
+routes = [
+	{ pattern = "subs.moecapital.com", custom_domain = true }
+]
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "bouncer-store"

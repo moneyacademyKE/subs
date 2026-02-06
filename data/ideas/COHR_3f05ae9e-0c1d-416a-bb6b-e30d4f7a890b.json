@@ -1,0 +1,10 @@
+{
+  "ticker": "COHR",
+  "companyName": "Coherent",
+  "thesisContent": "Following our recent review on LITE, our core view remains that the primary bottleneck in AI infrastructure is gradually shifting from compute toward interconnect bandwidth, with optics increasingly becoming the most direct constraint layer. Coherent’s latest results and management commentary further reinforce this trend. As hyperscaler AI clusters continue to scale, optical components are transitioning from cyclical demand drivers into a more structural infrastructure layer within the AI stack.\n\nThe most important takeaway this quarter is not the headline numbers but management’s explicit confirmation of the optical scale-up opportunity. The company sees CPO’s real inflection not in scale-out networks but in scale-up architectures — intra-rack and potentially board-level interconnects. As AI cluster design evolves toward higher-density rack-level communication, optical penetration could increase materially, potentially expanding the addressable market by an order of magnitude relative to today’s pluggable optics market.\n\nThis effectively shifts optics from being a connectivity component to becoming core infrastructure enabling compute scalability. It also explains why hyperscalers have recently accelerated optical architecture innovation.",
+  "confidenceScore": 10,
+  "id": "3f05ae9e-0c1d-416a-bb6b-e30d4f7a890b",
+  "originalLink": "https://fundaai.substack.com/p/reviewcohr-4q25-optical-bottleneck",
+  "publishedDate": "2026-02-05",
+  "author": "fundaai"
+}

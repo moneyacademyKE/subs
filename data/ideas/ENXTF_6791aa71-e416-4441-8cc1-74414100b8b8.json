@@ -1,0 +1,10 @@
+{
+  "ticker": "ENXTF",
+  "companyName": "Euronext",
+  "thesisContent": "Every market requires two things to exist: participants and a venue.\n\nStock exchanges serve as venues where transactions occur, security prices are determined, and capital is allocated. Here’s an interesting aspect about exchanges — they are basically [Lindy companies](https://www.marketsentiment.co/p/lindy-effect-in-investing-17b). \n\n[...] \n\n*   Think of the exchange as a ‘contra-index equity class’. If the index goes up, the constituent stocks thrive. If the index sinks, there’s market carnage. But the exchange is agnostic to these movements. It’s monetizing ‘activity’ instead of market optimism. Whether participants want to buy or sell stocks, the exchange pockets spreads and fees and also benefits from rising volatility and transaction volume during periods of market chaos.\n\n[...] \n\nThis leads to the more interesting question.\n\n**If exchanges profit from activity rather than market direction, should we expect them to outperform the very markets they host?**\n\nTo test this hypothesis, we construct a **global portfolio of exchanges** and compare its performance to a portfolio of the indices they host.\n\nNASDAQ and Intercontinental Exchange operate the two largest stock exchanges in the US: the NASDAQ and the NYSE, respectively. Euronext operates the major stock exchanges in 8 European countries. Japan Exchange Group owns the Tokyo Stock Exchange. Likewise, each exchange in the portfolio operates the primary exchange in its respective country.",
+  "confidenceScore": 8,
+  "id": "6791aa71-e416-4441-8cc1-74414100b8b8",
+  "originalLink": "https://marketsentiment.substack.com/p/the-house-always-wins",
+  "publishedDate": "2026-02-05",
+  "author": "marketsentiment"
+}

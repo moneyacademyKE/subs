@@ -1,0 +1,10 @@
+{
+  "ticker": "CRM",
+  "companyName": "Salesforce",
+  "thesisContent": "Tier 2: Platforms and systems of record. Salesforce, ServiceNow, Workday. These sit in a contested middle. Yes, they face seat-based pressure. But they also own the data AI agents need to act on - customer records, tickets, employee data. They’re not just workflow tools; they’re execution layers with massive switching costs. This is my favorite from a value perspective.\n\nConsider: if an AI agent needs to update a customer record, it’s writing to Salesforce. If it needs to resolve a ticket, it’s operating within ServiceNow. The platforms don’t disappear - they become the rails. OpenAI runs its entire comms on Slack. That’s not luck.\n\nThe risk for Tier 2 is real - Klarna leaving Salesforce shows it can happen. But these are deeply embedded systems of record, not easily ripped out. The market is pricing them like commodity SaaS when they are data infrastructure in disguise.\n\n...\n\nThe tiers will separate. Tier 1 infrastructure continues winning. Tier 2 platforms find a floor as the market distinguishes systems of record from commodity software, and some names like CRM and NOW catch a bid from token monetization. Tier 3 faces ongoing pressure.\n\nMy Approach:\n\nWithin software\n\nLong infrastructure and platforms at the right price (Databricks, Salesforce, Pinterest).",
+  "confidenceScore": 9,
+  "id": "f780fa8b-e67b-4598-9dee-17fa7653613d",
+  "originalLink": "https://sixsigmacapital.substack.com/p/the-great-saas-sorting-guest-post",
+  "publishedDate": "2026-02-05",
+  "author": "sixsigmacapital"
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "DDOG",
+  "companyName": "Datadog",
+  "thesisContent": "We spoke with three leading Datadog (DDOG) channel partners and tracked the latest developments in its relationship with OpenAI. Overall, DDOG’s core demand remained resilient in 4Q, with healthy cloud-migration momentum among traditional enterprises that should continue to accelerate into 2026. That said, more customers are evaluating self-built datalake / lakehouse architectures to avoid duplicate spend in log management. On AI, LLM Observability is ramping quickly and is increasingly a prerequisite before enterprises scale AI applications, while early feedback on Bits AI SRE has been more muted than expected post-GA. Separately, OpenAI’s DDOG usage outlook is more conservative versus a few months ago, as improving Chronosphere capabilities reduce reliance on DDOG. We therefore expect initial FY26 guidance to skew conservative, likely in line with buyside expectations.\n\n*   By quarter: growth re-accelerated in 3Q after 1H macro headwinds; **4Q accelerated to ~25% y/y,** **at the low end of the 25–27% expectation range**.\n\n    *   Year-end budget flush had limited impact on observability.\n\n    *   In parallel with data modernization, customers are more cautious on log-management architecture and increasingly prefer building datalake / lakehouse on Snowflake or Databricks to avoid double-paying for log storage via observability vendors.\n\n*   **FY26 outlook: modest acceleration to >25% y/y, but more conservative vs the “upper-20s” outlook from three months a**go, driven by renewed architecture reassessment.\n\n    *   DDOG continues to take share from legacy tools (e.g., Splunk), but faces challenges from newer-architecture offerings.\n\n    *   Pricing pressure could increase (not seen yet); greater emphasis may be needed on promoting cost-management tooling.",
+  "confidenceScore": 10,
+  "id": "49ac6621-74f7-49db-b967-1c1802930f52",
+  "originalLink": "https://fundaai.substack.com/p/previewddog-4q25-change-in-openai",
+  "publishedDate": "2026-02-05",
+  "author": "fundaai"
+}
