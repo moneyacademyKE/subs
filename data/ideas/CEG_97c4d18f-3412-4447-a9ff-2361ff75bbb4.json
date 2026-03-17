@@ -1,10 +1,1 @@
-{
-  "ticker": "CEG",
-  "companyName": "Constellation Energy",
-  "thesisContent": "An example of each that I like is:\n\n*   Front of Meter: Constellation Energy. They operate a broad portfolio of generating assets such as nuclear, hydroelectric, wind, solar, natural gas, etc. Their stock has done incredibly well over the past few years which shows a correlation to AI trends.",
-  "confidenceScore": 7,
-  "id": "97c4d18f-3412-4447-a9ff-2361ff75bbb4",
-  "originalLink": "https://defiweekly.substack.com/p/investing-in-the-machine-economy",
-  "publishedDate": "2026-02-05",
-  "author": "defiweekly"
-}
+{"ticker":"CEG","companyName":"Constellation Energy","industry":"Utilities","tags":["Energy","AI","Infrastructure","Nuclear"],"thesisSummary":"A 'Front of Meter' power provider with a diverse generation portfolio (nuclear, solar, wind) uniquely positioned to benefit from the massive power demands of AI data centers.","thesisContent":"*   Front of Meter: Constellation Energy. They operate a broad portfolio of generating assets such as nuclear, hydroelectric, wind, solar, natural gas, etc. Their stock has done incredibly well over the past few years which shows a correlation to AI trends.","id":"97c4d18f-3412-4447-a9ff-2361ff75bbb4","originalLink":"https://defiweekly.substack.com/p/investing-in-the-machine-economy","publishedDate":"2025-11-19","author":"defiweekly"}

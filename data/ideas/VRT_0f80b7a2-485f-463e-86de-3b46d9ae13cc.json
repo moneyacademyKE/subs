@@ -1,10 +1,1 @@
-{
-  "ticker": "VRT",
-  "companyName": "Vertiv Holdings",
-  "thesisContent": "*   VRT: Vertiv Holdings. In order to run these GPUs, you need liquid cooling. Vertiv is the leader in this category.",
-  "confidenceScore": 7,
-  "id": "0f80b7a2-485f-463e-86de-3b46d9ae13cc",
-  "originalLink": "https://defiweekly.substack.com/p/investing-in-the-machine-economy",
-  "publishedDate": "2026-02-05",
-  "author": "defiweekly"
-}
+{"ticker":"VRT","companyName":"Vertiv Holdings","industry":"Data Center Infrastructure","tags":["Liquid Cooling","Thermal Management","Infrastructure"],"thesisSummary":"Leader in liquid cooling technology, which is increasingly required to manage the thermal output of high-performance AI GPUs.","thesisContent":"VRT: Vertiv Holdings. In order to run these GPUs, you need liquid cooling. Vertiv is the leader in this category.","id":"0f80b7a2-485f-463e-86de-3b46d9ae13cc","originalLink":"https://defiweekly.substack.com/p/investing-in-the-machine-economy","publishedDate":"2025-11-19","author":"defiweekly"}

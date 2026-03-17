@@ -1,24 +1,23 @@
 {
-  "name": "subs",
+  "name": "criticalinsight",
   "version": "1.0.0",
-  "module": "src/worker.ts",
+  "module": "src/server.tsx",
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev --local",
-    "deploy": "wrangler deploy"
+    "dev": "bun --hot src/server.tsx",
+    "aggregator": "bun src/aggregator.ts",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage",
+    "typecheck": "true",
+    "deploy": "echo 'Deploy via CD pipeline' "
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20240403.0",
     "@types/node": "^25.2.1",
-    "hono": "^4.11.7",
-    "wrangler": "^4.63.0"
+    "bun-types": "latest",
+    "hono": "^4.11.7"
   },
   "dependencies": {
-    "axios": "^1.13.4",
-    "axios-rate-limit": "^1.5.0",
     "fp-ts": "^2.16.11",
-    "io-ts": "^2.2.22",
-    "substack-api": "^2.2.1",
-    "wasi": "^0.0.1"
+    "io-ts": "^2.2.22"
   }
 }

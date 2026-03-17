@@ -1,10 +1,1 @@
-{
-  "ticker": "VST",
-  "companyName": "Vistra Corp",
-  "thesisContent": "VST compressed against the 50 day",
-  "confidenceScore": 7,
-  "id": "93239adc-502b-4624-aba7-87874f03cc02",
-  "originalLink": "https://tradingengineered.substack.com/p/software-stocks-shine-semis-base",
-  "publishedDate": "2026-02-05",
-  "author": "tradingengineered"
-}
+{"ticker":"VST","companyName":"Vistra Corp","industry":"Utilities","tags":["Technical Analysis","Compression"],"thesisSummary":"The stock is currently showing price compression against its 50-day moving average.","thesisContent":"VST compressed against the 50 day","id":"93239adc-502b-4624-aba7-87874f03cc02","originalLink":"https://tradingengineered.substack.com/p/software-stocks-shine-semis-base","publishedDate":"2024-07-02","author":"tradingengineered"}

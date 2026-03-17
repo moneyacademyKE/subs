@@ -1,10 +1,1 @@
-{
-  "ticker": "NVTS",
-  "companyName": "Navitas Semiconductor",
-  "thesisContent": "*   NVTS: This is a more smaller play but showcases what is possible. Navitas creates power transformers based on GaN (Gallium Nitride) and SiC (Silicon Carbide) that allows you to step down large currents to ones needed by individual components. This is critical since the newer generation of GPUs etc are drawing increasingly more power.",
-  "confidenceScore": 7,
-  "id": "02756a90-4fc1-4c93-8665-db100f54463f",
-  "originalLink": "https://defiweekly.substack.com/p/investing-in-the-machine-economy",
-  "publishedDate": "2026-02-05",
-  "author": "defiweekly"
-}
+{"ticker":"NVTS","companyName":"Navitas Semiconductor","industry":"Semiconductors","tags":["Semiconductors","Power Electronics","Hardware"],"thesisSummary":"Produces GaN and SiC power transformers critical for managing the high power requirements of modern, energy-intensive AI GPUs.","thesisContent":"NVTS: This is a more smaller play but showcases what is possible. Navitas creates power transformers based on GaN (Gallium Nitride) and SiC (Silicon Carbide) that allows you to step down large currents to ones needed by individual components. This is critical since the newer generation of GPUs etc are drawing increasingly more power.","id":"02756a90-4fc1-4c93-8665-db100f54463f","originalLink":"https://defiweekly.substack.com/p/investing-in-the-machine-economy","publishedDate":"2025-11-19","author":"defiweekly"}

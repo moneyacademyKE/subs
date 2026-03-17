@@ -1,10 +1,1 @@
-{
-  "ticker": "AVGO",
-  "companyName": "Broadcom",
-  "thesisContent": "These big tech players usually work with two major custom silicon players. Broadcom and Marvell Technology are the two players which are dominating the custom silicon design segment, both of which are benefiting from this trend. What happens is that typically a design partner like Broadcom will offer intellectual property and technology to customers like Google, while the manufacturing of the chip is left to foundries like TSMC. Broadcom’s custom silicon is near $10 billion while Marvell’s custom silicon is around $2 billion.",
-  "confidenceScore": 8,
-  "id": "8693adac-4fa2-47e6-888c-a09f48e647ce",
-  "originalLink": "https://outperformingthemarket.substack.com/p/the-ai-deep-dive-the-rise-of-the",
-  "publishedDate": "2026-02-05",
-  "author": "outperformingthemarket"
-}
+{"ticker":"AVGO","companyName":"Broadcom Inc.","industry":"Semiconductors","tags":["AI","ASIC","Infrastructure","Custom Silicon"],"thesisSummary":"Broadcom is a dominant design partner for hyperscalers building custom ASICs, capturing significant value as big tech companies seek performance and efficiency beyond general-purpose GPUs.","thesisContent":"These big tech players usually work with two major custom silicon players. Broadcom and Marvell Technology are the two players which are dominating the custom silicon design segment, both of which are benefiting from this trend. What happens is that typically a design partner like Broadcom will offer intellectual property and technology to customers like Google, while the manufacturing of the chip is left to foundries like TSMC.\n\nBroadcom’s custom silicon is near $10 billion while Marvell’s custom silicon is around $2 billion.","id":"8693adac-4fa2-47e6-888c-a09f48e647ce","originalLink":"https://outperformingthemarket.substack.com/p/the-ai-deep-dive-the-rise-of-the","publishedDate":"2026-01-30","author":"outperformingthemarket"}

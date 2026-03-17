@@ -1,10 +1,1 @@
-{
-  "ticker": "CRM",
-  "companyName": "Salesforce",
-  "thesisContent": "Why does a company need to standardize Salesforce if an agent is just going to query data on leads on your behalf? Salesforce is a form and workflow wrapper, and the form and workflow can likely be scaffolded by AI into a database and then queried as needed. Every bit of UX or preference is at risk. Tableau as a concept is outdated; Figma (wireframes for humans) are at risk. The core way of how a human interacts with a computer is about to change, and Microsoft sits at the center of the old paradigm.",
-  "confidenceScore": 8,
-  "id": "598f091f-e23d-4ae0-a35a-68174055269a",
-  "originalLink": "https://semianalysis.substack.com/p/claude-code-is-the-inflection-point",
-  "publishedDate": "2026-02-05",
-  "author": "semianalysis"
-}
+{"ticker":"CRM","companyName":"Salesforce, Inc.","thesisContent":"Why does a company need to standardize Salesforce if an agent is just going to query data on leads on your behalf? Salesforce is a form and workflow wrapper, and the form and workflow can likely be scaffolded by AI into a database and then queried as needed. Every bit of UX or preference is at risk. Tableau as a concept is outdated; Figma (wireframes for humans) are at risk. The core way of how a human interacts with a computer is about to change, and Microsoft sits at the center of the old paradigm.","confidenceScore":8,"id":"598f091f-e23d-4ae0-a35a-68174055269a","originalLink":"https://semianalysis.substack.com/p/claude-code-is-the-inflection-point","publishedDate":"2026-02-05","author":"semianalysis","industry":"Enterprise Software / SaaS","tags":["Generative AI","Disruption","CRM","UI/UX","Digital Transformation"],"thesisSummary":"AI agents will replace traditional UI-heavy workflows like Salesforce and Tableau, rendering form-based CRM paradigms obsolete as natural language queries replace manual data entry and visualization."}

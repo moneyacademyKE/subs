@@ -1,10 +1,1 @@
-{
-  "ticker": "STX",
-  "companyName": "Seagate",
-  "thesisContent": "4.   Other mentions: Seagate and Western Digital. While not being memory, they’re storage which is also in a huge shortage as the amount of data generated explodes.",
-  "confidenceScore": 7,
-  "id": "613d9b61-9190-4802-91b4-14af60e483c5",
-  "originalLink": "https://defiweekly.substack.com/p/memory-commodity-or-scarcity",
-  "publishedDate": "2026-02-05",
-  "author": "defiweekly"
-}
+{"ticker":"STX","companyName":"Seagate","industry":"Storage","tags":["Data Storage","Supply Shortage"],"thesisSummary":"A play on the critical storage shortage driven by the explosion in global data generation as a result of the broader AI build-out.","thesisContent":"4. Other mentions: Seagate and Western Digital. While not being memory, they’re storage which is also in a huge shortage as the amount of data generated explodes.","id":"613d9b61-9190-4802-91b4-14af60e483c5","originalLink":"https://defiweekly.substack.com/p/memory-commodity-or-scarcity","publishedDate":"2026-01-14","author":"defiweekly"}

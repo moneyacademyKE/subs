@@ -1,20 +1,21 @@
-export interface StockPitch {
-  id: string; // SHA-256 of the article URL
+export interface Idea {
+  id: string;
   ticker: string;
   companyName: string;
-  sentiment: "bullish" | "bearish" | "neutral";
-  thesis: string;
-  catalysts: string[];
+  thesisSummary: string;
+  thesisContent?: string;
+  originalLink: string;
   author: string;
-  publication: string;
-  sourceUrl: string;
-  publishedAt: string;
-  scrapedAt: string;
+  publishedDate: string;
+  industry?: string;
+  tags?: string[];
+  research?: string; // Phase 9: AutoResearch Deep Dive
+  hash?: string;
 }
 
 export interface ScrapingResult {
   url: string;
   success: boolean;
-  pitch?: StockPitch;
+  idea?: Idea;
   error?: string;
 }

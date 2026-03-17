@@ -1,10 +1,1 @@
-{
-  "ticker": "IREN",
-  "companyName": "Iris Energy",
-  "thesisContent": "While there are many in this category I’ll talk about one that is common amongst most investors.\n*   IREN: Originally from Australia, they pivoted their 100% sustainable Bitcoin business to AI data center play. They currently have 3 GW of power secured which is the equivalent of 3 full scale Nuclear reactors.",
-  "confidenceScore": 8,
-  "id": "94336bd8-86a8-4cf0-a7cb-e9f22e59af41",
-  "originalLink": "https://defiweekly.substack.com/p/investing-in-the-machine-economy",
-  "publishedDate": "2026-02-05",
-  "author": "defiweekly"
-}
+{"ticker":"IREN","companyName":"Iris Energy","industry":"Data Centers","tags":["AI","Compute","Infrastructure","Energy"],"thesisSummary":"Former Bitcoin miner pivoting to AI data centers, leveraging 3GW of secured power to solve the massive supply constraint facing the AI infrastructure build-out.","thesisContent":"Remember how I talked about Front of Meter earlier in this article and how it is extremely hard to get connected to the grid (up to 5 years at this point)? Well turns out there’s a class of companies that have pre-existing power and know how to run high performance computers — BTC miners! They realised their advantage and have pivoted to running AI data centers instead. Now this landscape is more complex since you have a business that was geared to do one thing, now pivoting to do something else. While there are many in this category I’ll talk about one that is common amongst most investors.\n\n*   IREN: Originally from Australia, they pivoted their 100% sustainable Bitcoin business to AI data center play. They currently have 3 GW of power secured which is the equivalent of 3 full scale Nuclear reactors.\n\nI think what you have to understand in this category is how much purchasing power do these companies have relative to the people who rent their infrastructure? If power really is the constraint then these companies will do exceptionally well. If power is a cheap commodity that anyone can get (little evidence towards this), then expect to be bearish.","id":"94336bd8-86a8-4cf0-a7cb-e9f22e59af41","originalLink":"https://defiweekly.substack.com/p/investing-in-the-machine-economy","publishedDate":"2025-11-19","author":"defiweekly"}

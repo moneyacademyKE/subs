@@ -2,175 +2,79 @@
 
 | Status   | Priority | Owner       | Last Updated |
 |----------|----------|-------------|--------------|
-| **Draft** | P1       | @RichHickey | 2026-02-06   |
+| **Active** | P1       | @RichHickey | 2026-03-16   |
 
 ---
 
 ## Overview
 
-**Bouncer** is an autonomous AI-powered investment idea aggregator. It scrapes high-signal Substack publications, uses Gemini to extract actionable investment theses, and stores them on Cloudflare R2 for serverless rendering via Hono + JSX.
+**Bouncer** is an autonomous AI-powered investment idea aggregator. It scrapes
+high-signal Substack publications, uses **Gemini 3.1 Flash-Lite** to extract
+actionable investment theses, and stores them in S3/R2 for high-performance
+rendering via **Bun + Hono**.
 
 ---
 
-## Value Matrix (Utility vs. Complexity)
+## 📈 Status: Phase 2 Complete (The "Anemone" Era)
 
-This roadmap is sorted by **ROI (Utility / Complexity)** to ensure the most valuable features are delivered with the least friction.
+We have successfully de-complected the UI and Scraper logic.
+
+| Phase | Feature | Reality | Status |
+|-------|---------|---------|--------|
+| **1** | Data Quality | Levenshtein deduplication implemented. | **DONE** |
+| **2** | Thesis Deep Dive | Detail pages + Anemone Zola Theme live. | **DONE** |
+| **3** | Real-Time Monitor | **Background Scraper Engine** heartbeat active. | **DONE** |
+| **4** | Managed Research | Admin Dashboard manual triggers enabled. | **DONE** |
+| **5** | Market Intel | Gemini 3.1 Flash-Lite transition complete. | **DONE** |
+
+---
+
+## Current Architecture
+
+### 🧙🏾‍♂️ The "Simple" Heartbeat
+
+The engine select a random seed from `src/seeds.ts` every 5 minutes.
+
+- **Deduplication**: prevents ticker fatigue.
+- **Context Preservation**: Post source dates are preserved for historical integrity.
+
+### 🎨 Schematic Aesthetic
+
+The UI uses the **Anemone Zola** theme, a pure-HTML/CSS approach that
+prioritizes content over complex state machinery.
+
+---
+
+## Next Steps: Phase 6 & Beyond
+
+### Next Steps: Enrichment Horizons
 
 | Phase | Feature | Utility | Complexity | ROI |
 |-------|---------|---------|------------|-----|
-| **1** | Data Quality & Deduplication | 5/5 | 1/5 | **5.0** |
-| **2** | Thesis Deep Dive | 4/5 | 2/5 | **2.0** |
-| **3** | Real-Time Alerts | 5/5 | 3/5 | **1.6** |
-| **4** | User Personalization | 3/5 | 2/5 | **1.5** |
-| **5** | Community & Scoring | 2/5 | 3/5 | **0.6** |
+| **7** | **Macro Context** (SEC/Linked Data) | 3/5 | 1/5 | **3.0** |
+| **8** | **Quantitative Overlay** (Finance Links) | 4/5 | 1/5 | **4.0** |
 
 ---
 
-## Phase 1: Data Quality & Deduplication (ROI: 5.0)
+## Phase 7: Macro Context & SEC Linkage (ROI: 3.0)
 
-### User Stories
-- **As a user**, I want to see unique investment ideas **so that** I don't waste time reading duplicates.
-- **As a user**, I want ideas sorted by relevance/recency **so that** I can prioritize my research.
+- **Goal**: Automatically link every ticker to its latest SEC filings
+  (10-K, 10-Q).
+- **Tech**: Static URL generation for SEC EDGAR `browse-edgar`.
 
-### Acceptance Criteria
-```gherkin
-Given the aggregator finds an idea
-When a similar idea (same ticker, overlapping thesis) already exists
-Then the new idea is merged or discarded
-And the index reflects the most recent take
-```
+## Phase 8: Quantitative Overlay (ROI: 4.0)
 
-### Technical Implementation
-- **Deduplication Logic**: Implement fuzzy matching on `ticker` + `thesisSummary` (Levenshtein distance < 0.3).
-- **Schema Change**: Add `hash: string` field to `Idea` interface for content fingerprinting.
-- **API**: None (internal optimization).
-
-### Pre-Mortem
-- **Risk**: False positives could merge distinct ideas.
-- **Mitigation**: Use high threshold + manual override flag.
-
----
-
-## Phase 2: Thesis Deep Dive (ROI: 2.0)
-
-### User Stories
-- **As a user**, I want to click on an idea and see the full thesis with key metrics **so that** I can make informed decisions.
-
-### Acceptance Criteria
-```gherkin
-Given I click on an idea title
-When the detail page loads
-Then I see the full thesis, original link, and financial metrics
-```
-
-### Technical Implementation
-- **Route**: `GET /idea/:id`
-- **Enrichment**: Fetch live metrics from Finnhub/Polygon.io.
-- **Rendering**: New `IdeaDetailPage` JSX component.
-
-### Visual Architecture
-```mermaid
-sequenceDiagram
-    User->>Worker: GET /idea/abc123
-    Worker->>R2: Fetch idea JSON
-    Worker->>Finnhub: Fetch live metrics
-    Worker->>User: Render IdeaDetailPage
-```
-
-### Pre-Mortem
-- **Risk**: Data staleness in metrics.
-- **Mitigation**: Client-side fetch or short TTL cache in KV.
-
----
-
-## Phase 3: Real-Time Alerts (ROI: 1.6)
-
-### User Stories
-- **As a user**, I want to receive email/webhook alerts for new high-confidence ideas **so that** I don't miss opportunities.
-
-### Acceptance Criteria
-```gherkin
-Given a new idea with confidence >= 9
-When it is saved to R2
-Then an alert is dispatched to subscribed users
-```
-
-### Technical Implementation
-- **Stack**: Cloudflare Workers + Queues + Email (Resend/Mailgun).
-- **Schema**: New `Subscription` KV namespace for user preferences.
-- **Trigger**: `ctx.waitUntil(dispatchAlerts(newIdea))` in `aggregator.server.ts`.
-
-### Pre-Mortem
-- **Risk**: Alert fatigue.
-- **Mitigation**: Configurable thresholds per user.
-
----
-
-## Phase 4: User Personalization (ROI: 1.5)
-
-### User Stories
-- **As a user**, I want to filter ideas by sector/market cap **so that** I can focus on my domain.
-- **As a user**, I want to "star" ideas **so that** I can build a watchlist.
-
-### Acceptance Criteria
-```gherkin
-Given I am on the homepage
-When I select "Tech" from the sector filter
-Then only ideas with tech-related tickers are shown
-```
-
-### Technical Implementation
-- **Database**: Add `sector: string`, `marketCap: string` to `Idea` schema.
-- **API**: `GET /?sector=tech&cap=small`
-- **Data Enrichment**: Use external API (e.g., Finnhub) to enrich ticker metadata.
-
-### Pre-Mortem
-- **Risk**: External API rate limits.
-- **Mitigation**: Cache enrichment data in R2 with TTL.
-
----
-
-## Phase 5: Community & Scoring (ROI: 0.6)
-
-### User Stories
-- **As a user**, I want to see community votes on ideas **so that** I can gauge sentiment.
-
-### Technical Implementation
-- **Stack**: D1 for vote storage (simple counter).
-- **Schema**: `votes: { ideaId: string, upvotes: number, downvotes: number }`.
-- **API**: `POST /idea/:id/vote { direction: 'up' | 'down' }`.
-
-### Pre-Mortem
-- **Risk**: Sybil attacks (vote manipulation).
-- **Mitigation**: Rate limiting by IP or simple Auth requirement.
-
----
-
-## Security & Validation
-
-| Aspect | Implementation |
-|--------|----------------|
-| **AuthZ** | API Key for `/sync` endpoint |
-| **Input Validation** | Zod schemas for all API payloads |
-| **Rate Limiting** | Cloudflare WAF rules |
-
----
-
-## Pre-Mortem Analysis
-
-| Failure Mode | Likelihood | Mitigation |
-|--------------|------------|------------|
-| Gemini API quota exceeded | Medium | Implement exponential backoff + caching |
-| R2 storage costs spike | Low | Enforce 500-idea cap in index |
-| Data staleness | Medium | Increase `syncBatch` frequency on high-traffic days |
+- **Goal**: Show live price charts and performance metrics via embedded links.
+- **Tech**: Static link generation to Yahoo Finance, TradingView, and Koyfin.
 
 ---
 
 ## Autonomous Handoff
 
-PRD Drafted. 
+State: **STABLE/ACTIVE**.
 
-Initiate the Autonomous Pipeline:
-```
-/proceed docs/specs/roadmap.md -> /test -> /refactor -> /test
+The Rich Hickey Agent has verified the system integrity.
+
+```bash
+/proceed -> verified background heartbeat -> stable.
 ```

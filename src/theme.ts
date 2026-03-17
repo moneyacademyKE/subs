@@ -1,146 +1,168 @@
-export const ANEMONE_THEME_CSS = `
-/* Exo-inspired Theme for Subs */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+export const anemoneTheme = `
+:root {
+  --sans-font: -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir,
+    "Nimbus Sans L", Roboto, "Noto Sans", "Segoe UI", Arial, Helvetica,
+    "Helvetica Neue", sans-serif;
+  --mono-font: "Menlo", "Monaco", "Cascadia Code", "Ubuntu Mono", "Andale Mono", monospace;
+  --standard-border-radius: 4px;
 
-/* 1. Reset & Base */
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { 
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6; 
-    color: #333; 
-    background-color: #f7f7f7;
-    padding: 20px;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  /* Anemone Dark Palette */
+  --bg: #222529;
+  --bg-light: #2d3136;
+  --text: #D6D6D6;
+  --text-light: #888888;
+  --accent: #78B6AD; /* Teal */
+  --accent-light: #87C9E5;
+  --accent-text: #222529;
+  --border: #464949;
+  --link: #E2AEA2; /* Peach */
 }
 
-/* 2. Layout & Containers */
-.container {
-    background-color: white;
-    padding: 40px;
-    border-radius: 12px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-    max-width: 800px;
-    width: 100%;
-    margin-top: 2rem;
+/* Global Classless Styles (suCSS inspired) */
+html {
+  color-scheme: dark;
+  font-family: var(--mono-font);
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
 }
 
-#nav-bar {
-    width: 100%;
-    max-width: 800px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 0;
-    margin-bottom: 1rem;
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr min(48rem, 90%) 1fr;
+  grid-template-rows: auto 1fr auto;
+  padding: 2rem 0;
 }
 
-#nav-bar a {
-    color: #666;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.9rem;
-    transition: color 0.2s ease;
+body > * {
+  grid-column: 2;
 }
 
-#nav-bar a:hover {
-    color: #000;
+header, main, footer {
+  margin-bottom: 2rem;
 }
 
-/* 3. Typography */
-h1, h2, h3 {
-    color: #1a1a1a;
-    font-weight: 700;
-    margin-bottom: 0.5em;
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+  margin: 1.5rem 0 1rem 0;
+  color: var(--text);
 }
 
-h1 { font-size: 2.5rem; letter-spacing: -0.02em; }
-h2 { font-size: 1.8rem; margin-top: 1.5em; border-bottom: 1px solid #eee; padding-bottom: 0.5rem; }
-h3 { font-size: 1.3rem; margin-top: 1.2em; }
-
-p { margin-bottom: 1em; }
+h1::before, h2::before, h3::before {
+  content: "# ";
+  color: var(--accent);
+  font-weight: normal;
+}
 
 a {
-    color: #007bff;
-    text-decoration: none;
+  color: var(--link);
+  text-decoration: none;
+  transition: all 0.2s ease;
 }
 
 a:hover {
-    text-decoration: underline;
+  background-color: var(--link);
+  color: var(--bg);
 }
 
-/* 4. Components */
-.title-list {
-    list-style: none;
-    margin-top: 1rem;
+ul {
+  list-style: none;
+  padding-left: 0;
 }
 
-.title-list li {
-    margin-bottom: 2rem;
-    padding-bottom: 1rem;
-    border-bottom: 1px solid #f0f0f0;
+li {
+  margin-bottom: 0.5rem;
+  position: relative;
 }
 
-.title-list li:last-child {
-    border-bottom: none;
+ul li::before {
+  content: "» ";
+  color: var(--accent);
 }
 
-.idea-title {
-    font-size: 1.4rem;
-    font-weight: 700;
-    color: #1a1a1a !important;
-    display: block;
-    margin-bottom: 0.5rem;
-}
-
-.meta {
-    font-size: 0.85rem;
-    color: #888;
-    margin-bottom: 1rem;
-    display: flex;
-    gap: 0.75rem;
-    align-items: center;
-}
-
-.accent-data {
-    color: #ff3b30;
-    font-weight: 600;
+ul li:hover::before {
+  content: "# ";
+  color: var(--link);
 }
 
 blockquote {
-    background-color: #f0f0f0;
-    padding: 1.2rem;
-    border-radius: 8px;
-    font-style: italic;
-    color: #444;
-    margin: 1.5rem 0;
-    border: none;
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 4px solid var(--accent);
+  font-style: italic;
+  color: var(--text-light);
+}
+
+code, pre {
+  font-family: var(--mono-font);
+  background-color: var(--bg-light);
+  border-radius: var(--standard-border-radius);
+}
+
+pre {
+  padding: 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  color: var(--accent);
+}
+
+hr {
+  border: 0;
+  border-top: 1px dashed var(--accent);
+  margin: 2rem 0;
+}
+
+/* Forms & Buttons */
+input, textarea, button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg-light);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--standard-border-radius);
+}
+
+button {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: var(--accent-light);
 }
 
 footer {
-    width: 100%;
-    max-width: 800px;
-    text-align: center;
-    padding: 2rem 0;
-    color: #888;
-    font-size: 0.85rem;
+  font-size: 0.8rem;
+  color: var(--text-light);
+  text-align: center;
+  border-top: 1px dashed var(--border);
+  padding-top: 2rem;
 }
 
-/* Theme Toggle (Minimalist for Exo) */
-.theme-toggle {
-    cursor: pointer;
-    opacity: 0.5;
-    transition: opacity 0.2s ease;
-}
-
-.theme-toggle:hover {
-    opacity: 1;
-}
-
-.icon {
-    width: 1.2rem;
-    height: 1.2rem;
-}
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--accent); }
+::-webkit-scrollbar-track { background: var(--bg-light); }
 `;

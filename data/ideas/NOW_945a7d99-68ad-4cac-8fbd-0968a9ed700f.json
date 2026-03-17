@@ -1,10 +1,1 @@
-{
-  "ticker": "NOW",
-  "companyName": "ServiceNow",
-  "thesisContent": "Tier 2: Platforms and systems of record. Salesforce, ServiceNow, Workday. These sit in a contested middle. Yes, they face seat-based pressure. But they also own the data AI agents need to act on - customer records, tickets, employee data. They’re not just workflow tools; they’re execution layers with massive switching costs. This is my favorite from a value perspective.... The tiers will separate. Tier 1 infrastructure continues winning. Tier 2 platforms find a floor as the market distinguishes systems of record from commodity software, and some names like CRM and NOW catch a bid from token monetization.",
-  "confidenceScore": 9,
-  "id": "945a7d99-68ad-4cac-8fbd-0968a9ed700f",
-  "originalLink": "https://sixsigmacapital.substack.com/p/the-great-saas-sorting-guest-post",
-  "publishedDate": "2026-02-05",
-  "author": "sixsigmacapital"
-}
+{"ticker":"NOW","companyName":"ServiceNow","industry":"Enterprise Software","tags":["SaaS","AI","Value","Platforms"],"thesisSummary":"ServiceNow is a 'Tier 2' platform. While facing seat-based pressure, it holds the critical data and execution rails that AI agents require, making it a potentially mispriced play on structural data moats.","thesisContent":"Tier 2: Platforms and systems of record. Salesforce, ServiceNow, Workday. These sit in a contested middle. Yes, they face seat-based pressure. But they also own the data AI agents need to act on - customer records, tickets, employee data. They’re not just workflow tools; they’re execution layers with massive switching costs. This is my favorite from a value perspective.\n\nConsider: if an AI agent needs to update a customer record, it’s writing to Salesforce. If it needs to resolve a ticket, it’s operating within ServiceNow. The platforms don’t disappear - they become the rails.","id":"945a7d99-68ad-4cac-8fbd-0968a9ed700f","originalLink":"https://sixsigmacapital.substack.com/p/the-great-saas-sorting-guest-post","publishedDate":"2026-02-05","author":"sixsigmacapital"}

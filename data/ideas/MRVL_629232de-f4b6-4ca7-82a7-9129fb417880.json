@@ -1,10 +1,1 @@
-{
-  "ticker": "MRVL",
-  "companyName": "Marvell Technology",
-  "thesisContent": "These big tech players usually work with two major custom silicon players. Broadcom and Marvell Technology are the two players which are dominating the custom silicon design segment, both of which are benefiting from this trend. What happens is that typically a design partner like Broadcom will offer intellectual property and technology to customers like Google, while the manufacturing of the chip is left to foundries like TSMC. Broadcom’s custom silicon is near $10 billion while Marvell’s custom silicon is around $2 billion.",
-  "confidenceScore": 8,
-  "id": "629232de-f4b6-4ca7-82a7-9129fb417880",
-  "originalLink": "https://outperformingthemarket.substack.com/p/the-ai-deep-dive-the-rise-of-the",
-  "publishedDate": "2026-02-05",
-  "author": "outperformingthemarket"
-}
+{"ticker":"MRVL","companyName":"Marvell Technology","industry":"Semiconductors","tags":["AI","Custom Silicon","ASIC","Data Center","Growth"],"thesisSummary":"Marvell Technology is a dominant design partner for hyperscalers building custom AI chips (ASICs), benefiting from the secular trend of big tech firms moving toward internal silicon to optimize performance and efficiency.","thesisContent":"These big tech players usually work with two major custom silicon players. Broadcom and Marvell Technology are the two players which are dominating the custom silicon design segment, both of which are benefiting from this trend. What happens is that typically a design partner like Broadcom will offer intellectual property and technology to customers like Google, while the manufacturing of the chip is left to foundries like TSMC.\n\nBroadcom’s custom silicon is near $10 billion while Marvell’s custom silicon is around $2 billion. Nvidia too has expressed interest in building a custom silicon business, so this could also change the dynamics of the industry although it has yet to secure any customers.\n\nThe custom silicon data center market is expected to grow to $10 billion in 2024 and double in 2025.","id":"629232de-f4b6-4ca7-82a7-9129fb417880","originalLink":"https://outperformingthemarket.substack.com/p/the-ai-deep-dive-the-rise-of-the","publishedDate":"2026-01-30","author":"outperformingthemarket"}

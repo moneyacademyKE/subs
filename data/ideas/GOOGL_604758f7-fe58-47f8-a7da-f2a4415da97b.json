@@ -1,10 +1,1 @@
-{
-  "ticker": "GOOGL",
-  "companyName": "Alphabet Inc.",
-  "thesisContent": "Data center expert A noted\n\n*   AWS faced capacity constraints in May-June due to design issues, but stabilized in H2 after increased GPU procurement and improved progress. Many customers migrated to GCP during this period\n\nFor inference consumption, while we expect Anthropic to migrate more inference workloads to Google, GCP faces more rigid supply constraints due to TPU availability, limiting immediate response. Anthropic’s initial elastic inference demand will likely be satisfied by AWS\n\nTraining demand and increased revenue sharing will provide AWS additional flexibility.\n\nWe also analyzed this impact in the GOOG Preview.",
-  "confidenceScore": 7,
-  "id": "604758f7-fe58-47f8-a7da-f2a4415da97b",
-  "originalLink": "https://fundaai.substack.com/p/previewaws-4q25-anthropic-brings",
-  "publishedDate": "2026-02-05",
-  "author": "fundaai"
-}
+{"ticker":"GOOGL","companyName":"Alphabet Inc.","thesisContent":"Data center expert A noted\n\n*   AWS faced capacity constraints in May-June due to design issues, but stabilized in H2 after increased GPU procurement and improved progress. Many customers migrated to GCP during this period\n\nFor inference consumption, while we expect Anthropic to migrate more inference workloads to Google, GCP faces more rigid supply constraints due to TPU availability, limiting immediate response. Anthropic’s initial elastic inference demand will likely be satisfied by AWS\n\nTraining demand and increased revenue sharing will provide AWS additional flexibility.\n\nWe also analyzed this impact in the GOOG Preview.","confidenceScore":7,"id":"604758f7-fe58-47f8-a7da-f2a4415da97b","originalLink":"https://fundaai.substack.com/p/previewaws-4q25-anthropic-brings","publishedDate":"2026-02-05","author":"fundaai","industry":"Cloud Computing / AI Infrastructure","tags":["GOOGL","GCP","AWS","Cloud Infrastructure","TPU","AI Inference","Generative AI"],"thesisSummary":"GCP gained market share during AWS supply constraints, but near-term growth is tempered by TPU availability. While GCP wins in migration, AWS retains an edge in elastic inference demand due to better supply chain flexibility."}

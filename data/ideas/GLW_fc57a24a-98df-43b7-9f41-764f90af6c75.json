@@ -1,10 +1,1 @@
-{
-  "ticker": "GLW",
-  "companyName": "Corning",
-  "thesisContent": "7. [Meta inks $6B fiber deal with Corning for AI buildout](https://www.cnbc.com/2026/01/27/apple-supplier-corning-wins-6-billion-from-meta-for-ai-optical-fiber.html) as demand for ultra-fast connectivity fuels historic infrastructure spending. GLW surged 17% as demand from Meta, Nvidia, and OpenAI drives record growth.",
-  "confidenceScore": 8,
-  "id": "fc57a24a-98df-43b7-9f41-764f90af6c75",
-  "originalLink": "https://sundaymorningmarkets.substack.com/p/what-moved-the-markets-this-week-23e",
-  "publishedDate": "2026-02-05",
-  "author": "sundaymorningmarkets"
-}
+{"ticker":"GLW","companyName":"Corning","industry":"Optical Communications / Infrastructure","tags":["AI","Infrastructure","Optical Fiber","Growth"],"thesisSummary":"Corning has secured a $6B contract with Meta to supply optical fiber, highlighting its critical role in the massive infrastructure buildout required for AI data centers.","thesisContent":"Meta inks $6B fiber deal with Corning for AI buildout as demand for ultra-fast connectivity fuels historic infrastructure spending. GLW surged 17% as demand from Meta, Nvidia, and OpenAI drives record growth.","id":"fc57a24a-98df-43b7-9f41-764f90af6c75","originalLink":"https://sundaymorningmarkets.substack.com/p/what-moved-the-markets-this-week-23e","publishedDate":"2026-02-01","author":"sundaymorningmarkets"}
