@@ -121,7 +121,10 @@ export async function geminiAnalyze(
 }
 
 export async function generateHash(text: string): Promise<string> {
-  return Bun.password.hash(text, { algorithm: "bcrypt", cost: 4 }); // Simple enough for fingerprints
+  const msgUint8 = new TextEncoder().encode(text);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', msgUint8);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
 }
 
 export function levenshteinDistance(a: string, b: string): number {

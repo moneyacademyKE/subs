@@ -7,7 +7,7 @@ import { generateMoeReport, syncBatch, startScraperLoop, getScraperStatus } from
 // ============================================================================
 // 1. DATA (The "Value") - Pure Retrieval
 // ============================================================================
-const GEMINI_API_KEY = Bun.env.GEMINI_API_KEY || '';
+const GEMINI_API_KEY = (typeof process !== 'undefined' ? process.env.GEMINI_API_KEY : null) || '';
 const ADMIN_TOKEN = "nerd-token-123";
 
 // Initialize Scraper 🤖
@@ -16,7 +16,7 @@ if (GEMINI_API_KEY) {
 }
 
 // ============================================================================
-// 3. IO (The "System") - Hono App (Bun Runtime)
+// 3. IO (The "System") - Hono App
 // ============================================================================
 const app = new Hono();
 
@@ -75,6 +75,5 @@ app.get('/', async (c) => {
 });
 
 export default {
-  port: 3000,
   fetch: app.fetch,
 };

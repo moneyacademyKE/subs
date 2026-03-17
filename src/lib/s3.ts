@@ -1,4 +1,10 @@
-import { S3Client } from "bun";
+/**
+ * Rich Hickey: "Standardize the protocol, not the provider."
+ * We avoid static 'bun' imports to de-complect from the runtime during 
+ * the Cloudflare/Wrangler build process.
+ */
+// @ts-ignore
+const BunS3Client = typeof Bun !== 'undefined' ? (Bun as any).S3Client : null;
 
 export function createS3(config: {
   bucket?: string;
@@ -10,7 +16,7 @@ export function createS3(config: {
   const hasS3 = endpoint && accessKeyId && secretAccessKey;
 
   return hasS3
-    ? new S3Client({
+    ? new BunS3Client({
         bucket,
         endpoint,
         accessKeyId,
